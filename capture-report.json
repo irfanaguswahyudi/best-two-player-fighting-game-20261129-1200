@@ -1,0 +1,737 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "ready": true,
+    "ok": true,
+    "bytes": 85254,
+    "detail": {
+      "shot": "cover",
+      "steps": 154,
+      "captureAt": 154,
+      "fail": null,
+      "hp": [
+        88,
+        88
+      ],
+      "round": 1,
+      "phase": "fight",
+      "wins": [
+        0,
+        0
+      ],
+      "meter": [
+        18,
+        16
+      ],
+      "timer": 98,
+      "contacts": 1,
+      "fires": [
+        {
+          "beat": 0,
+          "by": 1,
+          "move": "cross",
+          "at": 45,
+          "gap": 102
+        },
+        {
+          "beat": 1,
+          "by": 0,
+          "move": "kick",
+          "at": 49,
+          "gap": 107
+        }
+      ],
+      "firedBeats": 2,
+      "totalBeats": 2,
+      "expect": {
+        "hp": [
+          88,
+          88
+        ],
+        "round": 1
+      }
+    },
+    "consoleErrors": [],
+    "failedReqs": []
+  },
+  {
+    "name": "2-mid-fight.jpg",
+    "ready": true,
+    "ok": true,
+    "bytes": 67510,
+    "detail": {
+      "shot": "mid",
+      "steps": 923,
+      "captureAt": 923,
+      "fail": null,
+      "hp": [
+        67,
+        60
+      ],
+      "round": 1,
+      "phase": "fight",
+      "wins": [
+        0,
+        0
+      ],
+      "meter": [
+        59,
+        52
+      ],
+      "timer": 86,
+      "contacts": 7,
+      "fires": [
+        {
+          "beat": 0,
+          "by": 0,
+          "move": "jab",
+          "at": 61,
+          "gap": 49
+        },
+        {
+          "beat": 1,
+          "by": 1,
+          "move": "jab",
+          "at": 181,
+          "gap": 74
+        },
+        {
+          "beat": 2,
+          "by": 0,
+          "move": "cross",
+          "at": 301,
+          "gap": 103
+        },
+        {
+          "beat": 3,
+          "by": 1,
+          "move": "cross",
+          "at": 421,
+          "gap": 146
+        },
+        {
+          "beat": 4,
+          "by": 0,
+          "move": "kick",
+          "at": 541,
+          "gap": 109
+        },
+        {
+          "beat": 5,
+          "by": 1,
+          "move": "kick",
+          "at": 661,
+          "gap": 172
+        },
+        {
+          "beat": 6,
+          "by": 0,
+          "move": "kick",
+          "at": 781,
+          "gap": 110
+        }
+      ],
+      "firedBeats": 7,
+      "totalBeats": 7,
+      "expect": {
+        "hp": [
+          67,
+          60
+        ],
+        "round": 1
+      }
+    },
+    "consoleErrors": [],
+    "failedReqs": []
+  },
+  {
+    "name": "3-special.jpg",
+    "ready": true,
+    "ok": true,
+    "bytes": 73352,
+    "detail": {
+      "shot": "special",
+      "steps": 2354,
+      "captureAt": 2354,
+      "fail": null,
+      "hp": [
+        100,
+        78
+      ],
+      "round": 1,
+      "phase": "fight",
+      "wins": [
+        0,
+        0
+      ],
+      "meter": [
+        50,
+        100
+      ],
+      "timer": 64,
+      "contacts": 1,
+      "fires": [
+        {
+          "beat": 0,
+          "by": 0,
+          "move": "jab",
+          "at": 61,
+          "gap": 54
+        },
+        {
+          "beat": 1,
+          "by": 1,
+          "move": "jab",
+          "at": 109,
+          "gap": 54
+        },
+        {
+          "beat": 2,
+          "by": 0,
+          "move": "jab",
+          "at": 157,
+          "gap": 55
+        },
+        {
+          "beat": 3,
+          "by": 1,
+          "move": "jab",
+          "at": 205,
+          "gap": 56
+        },
+        {
+          "beat": 4,
+          "by": 0,
+          "move": "jab",
+          "at": 253,
+          "gap": 56
+        },
+        {
+          "beat": 5,
+          "by": 1,
+          "move": "jab",
+          "at": 301,
+          "gap": 52
+        },
+        {
+          "beat": 6,
+          "by": 0,
+          "move": "jab",
+          "at": 349,
+          "gap": 53
+        },
+        {
+          "beat": 7,
+          "by": 1,
+          "move": "jab",
+          "at": 397,
+          "gap": 53
+        },
+        {
+          "beat": 8,
+          "by": 0,
+          "move": "jab",
+          "at": 445,
+          "gap": 54
+        },
+        {
+          "beat": 9,
+          "by": 1,
+          "move": "jab",
+          "at": 493,
+          "gap": 55
+        },
+        {
+          "beat": 10,
+          "by": 0,
+          "move": "jab",
+          "at": 541,
+          "gap": 55
+        },
+        {
+          "beat": 11,
+          "by": 1,
+          "move": "jab",
+          "at": 589,
+          "gap": 56
+        },
+        {
+          "beat": 12,
+          "by": 0,
+          "move": "jab",
+          "at": 637,
+          "gap": 57
+        },
+        {
+          "beat": 13,
+          "by": 1,
+          "move": "jab",
+          "at": 685,
+          "gap": 52
+        },
+        {
+          "beat": 14,
+          "by": 0,
+          "move": "jab",
+          "at": 733,
+          "gap": 53
+        },
+        {
+          "beat": 15,
+          "by": 1,
+          "move": "jab",
+          "at": 781,
+          "gap": 54
+        },
+        {
+          "beat": 16,
+          "by": 0,
+          "move": "jab",
+          "at": 829,
+          "gap": 55
+        },
+        {
+          "beat": 17,
+          "by": 1,
+          "move": "jab",
+          "at": 877,
+          "gap": 55
+        },
+        {
+          "beat": 18,
+          "by": 0,
+          "move": "jab",
+          "at": 925,
+          "gap": 56
+        },
+        {
+          "beat": 19,
+          "by": 1,
+          "move": "jab",
+          "at": 973,
+          "gap": 56
+        },
+        {
+          "beat": 20,
+          "by": 0,
+          "move": "jab",
+          "at": 1021,
+          "gap": 53
+        },
+        {
+          "beat": 21,
+          "by": 1,
+          "move": "jab",
+          "at": 1069,
+          "gap": 54
+        },
+        {
+          "beat": 22,
+          "by": 0,
+          "move": "jab",
+          "at": 1117,
+          "gap": 55
+        },
+        {
+          "beat": 23,
+          "by": 1,
+          "move": "jab",
+          "at": 1165,
+          "gap": 55
+        },
+        {
+          "beat": 24,
+          "by": 0,
+          "move": "jab",
+          "at": 1213,
+          "gap": 56
+        },
+        {
+          "beat": 25,
+          "by": 1,
+          "move": "jab",
+          "at": 1261,
+          "gap": 57
+        },
+        {
+          "beat": 26,
+          "by": 0,
+          "move": "jab",
+          "at": 1309,
+          "gap": 54
+        },
+        {
+          "beat": 27,
+          "by": 1,
+          "move": "jab",
+          "at": 1357,
+          "gap": 54
+        },
+        {
+          "beat": 28,
+          "by": 0,
+          "move": "jab",
+          "at": 1405,
+          "gap": 55
+        },
+        {
+          "beat": 29,
+          "by": 1,
+          "move": "jab",
+          "at": 1453,
+          "gap": 55
+        },
+        {
+          "beat": 30,
+          "by": 0,
+          "move": "jab",
+          "at": 1501,
+          "gap": 56
+        },
+        {
+          "beat": 31,
+          "by": 1,
+          "move": "jab",
+          "at": 1549,
+          "gap": 57
+        },
+        {
+          "beat": 32,
+          "by": 0,
+          "move": "jab",
+          "at": 1597,
+          "gap": 54
+        },
+        {
+          "beat": 33,
+          "by": 1,
+          "move": "jab",
+          "at": 1645,
+          "gap": 54
+        },
+        {
+          "beat": 34,
+          "by": 0,
+          "move": "jab",
+          "at": 1693,
+          "gap": 55
+        },
+        {
+          "beat": 35,
+          "by": 1,
+          "move": "jab",
+          "at": 1741,
+          "gap": 56
+        },
+        {
+          "beat": 36,
+          "by": 0,
+          "move": "jab",
+          "at": 1789,
+          "gap": 56
+        },
+        {
+          "beat": 37,
+          "by": 1,
+          "move": "jab",
+          "at": 1837,
+          "gap": 52
+        },
+        {
+          "beat": 38,
+          "by": 0,
+          "move": "jab",
+          "at": 1885,
+          "gap": 53
+        },
+        {
+          "beat": 39,
+          "by": 1,
+          "move": "jab",
+          "at": 1933,
+          "gap": 53
+        },
+        {
+          "beat": 40,
+          "by": 0,
+          "move": "special",
+          "at": 2100,
+          "gap": 226
+        }
+      ],
+      "firedBeats": 41,
+      "totalBeats": 41,
+      "expect": {
+        "hp": [
+          100,
+          78
+        ],
+        "round": 1
+      }
+    },
+    "consoleErrors": [],
+    "failedReqs": []
+  },
+  {
+    "name": "4-ko-win.jpg",
+    "ready": true,
+    "ok": true,
+    "bytes": 73982,
+    "detail": {
+      "shot": "ko",
+      "steps": 4171,
+      "captureAt": 4171,
+      "fail": null,
+      "hp": [
+        67,
+        0
+      ],
+      "round": 3,
+      "phase": "matchEnd",
+      "wins": [
+        2,
+        1
+      ],
+      "meter": [
+        70,
+        100
+      ],
+      "timer": 78,
+      "contacts": 25,
+      "fires": [
+        {
+          "beat": 0,
+          "by": 0,
+          "move": "kick",
+          "at": 61,
+          "gap": 110
+        },
+        {
+          "beat": 1,
+          "by": 0,
+          "move": "kick",
+          "at": 181,
+          "gap": 108
+        },
+        {
+          "beat": 2,
+          "by": 0,
+          "move": "kick",
+          "at": 301,
+          "gap": 105
+        },
+        {
+          "beat": 3,
+          "by": 0,
+          "move": "kick",
+          "at": 421,
+          "gap": 103
+        },
+        {
+          "beat": 4,
+          "by": 0,
+          "move": "kick",
+          "at": 541,
+          "gap": 104
+        },
+        {
+          "beat": 5,
+          "by": 0,
+          "move": "kick",
+          "at": 661,
+          "gap": 105
+        },
+        {
+          "beat": 6,
+          "by": 0,
+          "move": "kick",
+          "at": 781,
+          "gap": 103
+        },
+        {
+          "beat": 7,
+          "by": 0,
+          "move": "kick",
+          "at": 901,
+          "gap": 104
+        },
+        {
+          "beat": 8,
+          "by": 0,
+          "move": "jab",
+          "at": 1021,
+          "gap": 54
+        },
+        {
+          "beat": 9,
+          "by": 1,
+          "move": "kick",
+          "at": 61,
+          "gap": 172
+        },
+        {
+          "beat": 10,
+          "by": 1,
+          "move": "kick",
+          "at": 181,
+          "gap": 172
+        },
+        {
+          "beat": 11,
+          "by": 1,
+          "move": "kick",
+          "at": 301,
+          "gap": 171
+        },
+        {
+          "beat": 12,
+          "by": 1,
+          "move": "kick",
+          "at": 421,
+          "gap": 180
+        },
+        {
+          "beat": 13,
+          "by": 1,
+          "move": "kick",
+          "at": 541,
+          "gap": 174
+        },
+        {
+          "beat": 14,
+          "by": 1,
+          "move": "kick",
+          "at": 661,
+          "gap": 174
+        },
+        {
+          "beat": 15,
+          "by": 1,
+          "move": "kick",
+          "at": 781,
+          "gap": 174
+        },
+        {
+          "beat": 16,
+          "by": 1,
+          "move": "jab",
+          "at": 901,
+          "gap": 77
+        },
+        {
+          "beat": 17,
+          "by": 1,
+          "move": "jab",
+          "at": 61,
+          "gap": 66
+        },
+        {
+          "beat": 18,
+          "by": 0,
+          "move": "jab",
+          "at": 181,
+          "gap": 57
+        },
+        {
+          "beat": 19,
+          "by": 1,
+          "move": "cross",
+          "at": 301,
+          "gap": 143
+        },
+        {
+          "beat": 20,
+          "by": 0,
+          "move": "kick",
+          "at": 421,
+          "gap": 106
+        },
+        {
+          "beat": 21,
+          "by": 1,
+          "move": "kick",
+          "at": 541,
+          "gap": 178
+        },
+        {
+          "beat": 22,
+          "by": 0,
+          "move": "kick",
+          "at": 661,
+          "gap": 111
+        },
+        {
+          "beat": 23,
+          "by": 0,
+          "move": "kick",
+          "at": 781,
+          "gap": 108
+        },
+        {
+          "beat": 24,
+          "by": 0,
+          "move": "kick",
+          "at": 901,
+          "gap": 106
+        },
+        {
+          "beat": 25,
+          "by": 0,
+          "move": "kick",
+          "at": 1021,
+          "gap": 103
+        },
+        {
+          "beat": 26,
+          "by": 0,
+          "move": "kick",
+          "at": 1141,
+          "gap": 104
+        },
+        {
+          "beat": 27,
+          "by": 0,
+          "move": "special",
+          "at": 1261,
+          "gap": 220
+        }
+      ],
+      "firedBeats": 28,
+      "totalBeats": 28,
+      "expect": {
+        "hp": [
+          67,
+          0
+        ],
+        "round": 3,
+        "wins": [
+          2,
+          1
+        ]
+      }
+    },
+    "consoleErrors": [],
+    "failedReqs": []
+  },
+  {
+    "name": "interactive",
+    "consoleErrors": [],
+    "failedReqs": [],
+    "liveState": {
+      "title": "Rivet Reverb — Two-Player Fighting Game",
+      "hasCanvas": true,
+      "live": {
+        "hp": [
+          86,
+          100
+        ],
+        "phase": "fight",
+        "timer": 97,
+        "wins": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+]
